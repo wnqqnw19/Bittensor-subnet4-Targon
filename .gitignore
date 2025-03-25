@@ -16,4 +16,4 @@ packages
 *.npy
 models.txt
 vllm
-config.json
+# config.json
