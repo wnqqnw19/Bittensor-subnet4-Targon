@@ -1,0 +1,50 @@
+// add config.json file in targon folder
+
+{
+    "miner_api_key": "your open api key",
+    "miner_endpoints": {
+        "nvidia/Llama-3.1-Nemotron-70B-Instruct-HF": {
+            "port": "8001",
+            "url": "your vps url, for example 185.141.218.201",
+            "type": "qps",
+            "qps": "99999999"
+        },
+        "deepseek-ai/DeepSeek-V3": {
+            "port": "8002",
+            "url": "your vps url",
+            "type": "qps",
+            "qps": "99999999"
+        },
+        "NousResearch/Hermes-3-Llama-3.1-8B": {
+            "port": "8003",
+            "url": "your vps url",
+            "type": "qps",
+            "qps": "99999999"
+        },
+        "EnvyIrys/EnvyIrys_sn111_14": {
+            "port": "8004",
+            "url": "your vps url",
+            "type": "qps",
+            "qps": "99999999"
+        },
+        "deepseek-ai/DeepSeek-R1": {
+            "port": "8005",
+            "url": "your vps url",
+            "type": "qps",
+            "qps": "99999999"
+        },
+        "deepseek-ai/DeepSeek-R1-Distill-Llama-70B": {
+            "port": "8006",
+            "url": "your vps url",
+            "type": "qps",
+            "qps": "99999999"
+        },
+        "TheDrummer/Cydonia-22B-v1.3": {
+            "port": "8007",
+            "url": "your vps url",
+            "type": "qps",
+            "qps": "99999999"
+        }
+    }
+  }
+
